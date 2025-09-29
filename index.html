@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Promoção de Pneus | Oferta Imperdível</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .hero {
+      background: #ffcc00;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    .container {
+      padding: 30px 20px;
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    input, select, textarea {
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    button {
+      padding: 15px;
+      background: #111;
+      color: white;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #333;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9em;
+      color: #777;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 1.5em;
+      }
+
+      .container {
+        padding: 20px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Oficina Pneus Rápidos</h2>
+</header>
+
+<section class="hero">
+  <h1>Promoção Imperdível: Pneus com até 40% OFF!</h1>
+  <p>Faça sua cotação gratuita agora mesmo.</p>
+</section>
+
+<section class="container">
+  <h2>Solicite sua Cotação</h2>
+  <form action="https://seu-backend-ou-formulario.com" method="POST">
+    <input type="text" name="nome" placeholder="Seu nome" required>
+    <input type="tel" name="telefone" placeholder="Telefone / WhatsApp" required>
+    <input type="text" name="modelo" placeholder="Modelo do carro" required>
+    <select name="aro" required>
+      <option value="">Selecione o aro</option>
+      <option>Aro 13</option>
+      <option>Aro 14</option>
+      <option>Aro 15</option>
+      <option>Aro 16</option>
+      <option>Aro 17+</option>
+    </select>
+    <textarea name="mensagem" placeholder="Mensagem ou dúvida (opcional)" rows="3"></textarea>
+    <button type="submit">Quero minha cotação</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 Oficina Pneus Rápidos - Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
